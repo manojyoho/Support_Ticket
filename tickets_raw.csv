@@ -1,0 +1,47 @@
+ticket_id,text,category
+1.0,REFUND NOT RECEIVED,BILLING
+2.0,Charged Twice For Order,Billing
+3.0,wrong invoice amount,Billing
+4.0,payment failed,Billing
+5.0,subscription charged again,Billing
+6.0,need invoice copy,Billing
+7.0,wrong tax amount,Billing
+8.0,update payment method,Billing
+9.0,late fee charged,Billing
+10.0,card charged after cancellation,Billing
+11.0,billing address incorrect,Billing
+12.0,duplicate payment refund,Billing
+13.0,monthly plan price changed,Billing
+14.0,payment receipt missing,Billing
+15.0,wrong currency on invoice,Billing
+16.0,APP CRASHES ON DASHBOARD,TECHNICAL
+17.0,website loading slowly,Technical
+18.0,error 500 while saving,Technical
+19.0,unable to upload file,Technical
+20.0,mobile app keeps freezing,Technical
+21.0,server error on password reset,Technical
+22.0,checkout page not responding,Technical
+23.0,API request timeout,Technical
+24.0,cannot download report,Technical
+25.0,browser shows blank screen,Technical
+26.0,notification service not working,Technical
+27.0,database connection error,Technical
+28.0,file export failed,Technical
+29.0,locked out of account,Account
+30.0,change registered email,Account
+31.0,deactivate my account,Account
+32.0,cannot login with password,Account
+33.0,update phone number,Account
+34.0,create new user account,Account
+35.0,verification code not received,Account
+36.0,reset my username,Account
+37.0,account access suspended,Account
+38.0,merge two user profiles,Account
+39.0,REFUND NOT RECEIVED,BILLING
+40.0,subscription charged again,Billing
+41.0,website loading slowly,Technical
+42.0,change registered email,Account
+43.0,reset my username,Account
+44.0,,
+45.0,,Billing
+,Need help with my account,
